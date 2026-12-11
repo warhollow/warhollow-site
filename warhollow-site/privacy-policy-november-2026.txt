@@ -237,7 +237,7 @@ Third-party providers may process that information under their own terms, licens
 Warhollow does not control the independent data retention, AI training, security, or other processing practices of third-party services selected by customers.
 Customers should evaluate the privacy and security practices of any external service before transmitting personal, confidential, or sensitive information.
 8. Cookies and Similar Technologies
-Warhollow and its service providers may use cookies, browser storage, session identifiers, and similar technologies in connection with our websites and customer portals.
+Warhollow and its service providers may use cookies, browser storage, session identifiers, and similar technologies in connection with our websites and customer portals. On the public marketing website, we use Google Ads technology provided by Google LLC to measure advertising performance and support advertising, which may involve cookies, device information, and website interaction information. Google may process that information under its own privacy policy and terms.
 These technologies may be used for:
     • Authentication and login sessions;
     • Account security;
@@ -252,7 +252,7 @@ Certain technologies are necessary to provide functionality that you request or 
 Where we use non-essential cookies or similar technologies for purposes requiring consent, we will provide appropriate choices and obtain consent as required by applicable law.
 Our authentication, payment, and security providers may use cookies or similar technologies in providing their services.
 You may manage cookies through your browser settings and any cookie preference functionality we make available. Restricting certain cookies may affect your ability to sign in, complete purchases, or use parts of the Services.
-Warhollow does not sell personal information or share personal information for cross-context behavioral advertising or targeted advertising as those terms are defined under applicable privacy laws.
+The Google tag is used only on the public marketing website. It is not used in customer workspaces, authenticated customer portals, or administrative interfaces. We do not send customer account information, email addresses, AI prompts, Workspace Content, workload information, or payment information to Google through this tag.
 9. Legal Bases for Processing
 Where applicable privacy law requires a legal basis for processing personal information, we rely on one or more of the following:
 Performance of a Contract
@@ -469,8 +469,7 @@ Customers may independently process additional categories of information within 
 Purposes and Disclosures
 The categories described above may be processed for the business and commercial purposes described in Section 5 and disclosed to the categories of recipients described in Section 10.
 Sale, Sharing, and Targeted Advertising
-Warhollow does not sell personal information or share personal information for cross-context behavioral advertising.
-We do not process personal information for targeted advertising as defined under applicable comprehensive U.S. state privacy laws.
+Warhollow does not sell personal information. The public marketing website may use Google Ads technology for advertising measurement and advertising as described in Section 8. We do not use customer account or workspace information for cross-context behavioral advertising or targeted advertising.
 Sensitive Personal Information
 Where applicable, we process sensitive personal information only for purposes permitted by law, including providing requested Services, authentication, security, fraud prevention, and legal compliance.
 Retention

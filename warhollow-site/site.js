@@ -1,5 +1,21 @@
 const mark = `<span class="brand-cursor" aria-hidden="true"><i></i></span>`;
 const portalUrl = "https://portal.warhollow.com";
+const GOOGLE_ADS_ID = "AW-18594668787";
+
+function loadGoogleAdsTag() {
+  if (window.__warhollowGoogleAdsLoaded || !["warhollow.com", "www.warhollow.com", "localhost", "127.0.0.1"].includes(window.location.hostname)) return;
+  window.__warhollowGoogleAdsLoaded = true;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function gtag() { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", GOOGLE_ADS_ID);
+  const script = document.createElement("script");
+  script.async = true;
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`;
+  document.head.appendChild(script);
+}
+
+loadGoogleAdsTag();
 
 function header() {
   return `<header class="site-header">
