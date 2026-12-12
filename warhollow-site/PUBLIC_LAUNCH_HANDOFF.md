@@ -1,6 +1,6 @@
 # Public Launch Website — Handoff Note
 
-Last updated: November 23, 2026
+Last updated: December 11, 2026
 
 ## Current state
 
@@ -8,6 +8,7 @@ Last updated: November 23, 2026
 - Pull request `#1` launched the redesign through merge commit `5f909a4`.
 - Pull request `#2` deployed the Firefox presentation fix through merge commit `91f56f3`.
 - Cloudflare Pages reported successful production deployments for both merges.
+- Google Ads base-tag deployment commit `2e36b2d` and outbound-click conversion deployment commit `4fa17ec` are live on `main`.
 - Development continues in the worktree at `/home/warhollow/warhollow/warhollow-website-public-launch` on `feature/public-launch-website`.
 
 ## Completed
@@ -27,6 +28,10 @@ Last updated: November 23, 2026
 - Kept product cards horizontal at full desktop widths and in two columns at compact desktop/tablet widths; small phones use one column.
 - Published the Privacy Policy and Terms of Service dated November 23, 2026.
 - Improved legal-page typography, section navigation, list rendering, disclaimer treatment, and responsive behavior.
+- Added the Google Ads tag `AW-18594668787` through the shared public-site script; it initializes once and is restricted to public marketing-site hostnames.
+- Added Google Ads outbound-click conversion tracking with label `AW-18594668787/9BVoCOP4wcodEPPB0KJF` to product-selection and primary launch CTAs on the global and Singapore pages.
+- Kept sign-in, generic footer portal links, customer portals, customer workspaces, and administrative interfaces outside conversion tracking; no enhanced conversions or customer data are sent.
+- Updated the Privacy Policy to disclose Google Ads technology and the public marketing-site-only scope.
 
 ## Validation completed
 
@@ -40,6 +45,7 @@ Last updated: November 23, 2026
 - The live homepage was verified to contain the new headquarters map.
 - The live Singapore page and November 23 legal-policy references were verified after deployment.
 - The Firefox-specific compatibility deployment completed successfully in Cloudflare Pages.
+- Google Ads conversion JavaScript syntax and `git diff --check` passed locally; navigation remains native and is not blocked by the conversion callback.
 
 ## Preview
 
@@ -60,8 +66,9 @@ python3 -m http.server 4173 --bind 127.0.0.1
 2. Configure and validate Sentinel purchasing at $399/month in the customer portal and billing system. The public website now presents Sentinel as available, but this branch does not change portal, Stripe, provisioning, or infrastructure behavior.
 3. The user reviewed the production site in Firefox and approved the presentation after the compatibility fix. Continue cross-browser review after future visual changes.
 4. The homepage and Singapore page still use `noindex`, and `robots.txt` still disallows crawling. Remove those controls and advertise `sitemap.xml` only when public search indexing is explicitly approved.
-5. Keep the November 23, 2026 legal text files as the canonical website sources unless replacement policies are approved.
-6. Use pull requests and require a successful Cloudflare Pages check for subsequent production changes.
+5. Keep the December 11, 2026 Privacy Policy text and the November 23, 2026 Terms text as the canonical website sources unless replacement policies are approved.
+6. Paid-subscription conversion tracking remains outside this repository because checkout occurs in the customer portal; add a portal-to-site or server-side handoff only if that scope changes.
+7. Use pull requests and require a successful Cloudflare Pages check for subsequent production changes.
 
 ## Production references
 
