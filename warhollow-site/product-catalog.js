@@ -50,7 +50,7 @@ class ProductCatalog extends HTMLElement {
         <div class="product-price"><strong>${product.price}</strong>${product.cadence ? `<span>${product.cadence}</span>` : ""}</div>
         <ul class="spec-list" aria-label="${product.name} specifications">${product.specs.map((spec) => `<li>${spec}</li>`).join("")}</ul>
         ${product.available
-          ? `<a class="button ${product.featured ? "primary" : "secondary"}" href="https://portal.warhollow.com">${market ? "Launch " : "Choose "}${product.name}<span aria-hidden="true">↗</span></a>`
+          ? `<a class="button ${product.featured ? "primary" : "secondary"}" href="https://portal.warhollow.com" data-ads-conversion>${market ? "Launch " : "Choose "}${product.name}<span aria-hidden="true">↗</span></a>`
           : `<span class="button disabled" aria-disabled="true">Not yet available</span>`}
       </article>`).join("")}</div>
       <p class="catalog-note">Ghost, Shadow, and Sentinel are recurring monthly subscriptions. Execution location: New York, United States.</p>`;
