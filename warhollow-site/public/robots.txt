@@ -1,0 +1,31 @@
+# Legitimate organic-search crawlers may crawl the public marketing site.
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+# These agents are not required for organic search indexing. This is an
+# advisory preference only; Cloudflare and origin access controls remain the
+# security boundary for all traffic.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+# Other crawlers are not granted special access by robots.txt. Existing
+# Cloudflare bot protection and access controls remain authoritative.
+User-agent: *
+Allow: /
+
+Sitemap: https://warhollow.com/sitemap.xml

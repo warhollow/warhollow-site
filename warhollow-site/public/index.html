@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#07090a">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="index, follow">
   <title>Warhollow — Your AI Headquarters</title>
   <meta name="description" content="Launch a ready-to-use, persistent Linux environment for your AI projects, tools, and workflows.">
   <link rel="canonical" href="https://warhollow.com/">
@@ -13,9 +13,31 @@
   <meta property="og:title" content="Warhollow — Your AI Headquarters">
   <meta property="og:description" content="AI infrastructure, simplified. Choose your presence and start building.">
   <meta property="og:url" content="https://warhollow.com/">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Warhollow — Your AI Headquarters">
+  <meta name="twitter:description" content="AI infrastructure, simplified. Choose your presence and start building.">
   <link rel="stylesheet" href="/styles.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Warhollow","url":"https://warhollow.com/","description":"Globally accessible U.S.-based AI infrastructure provider."}</script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://warhollow.com/#website",
+          "url": "https://warhollow.com/",
+          "name": "Warhollow",
+          "description": "AI infrastructure, simplified."
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://warhollow.com/#organization",
+          "name": "Warhollow",
+          "url": "https://warhollow.com/",
+          "description": "U.S.-based provider of hosted AI infrastructure and persistent Linux environments."
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
